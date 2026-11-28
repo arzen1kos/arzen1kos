@@ -168,18 +168,16 @@
 🕑︎ Time Zone: Pacific/Auckland
 
 💬 Programming Languages: 
-Markdown                 4 hrs 35 mins       ███████████░░░░░░░░░░░░░░   43.92 % 
-C++                      1 hr 25 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.57 % 
-CMake                    1 hr 2 mins         ███░░░░░░░░░░░░░░░░░░░░░░   10.02 % 
-YAML                     47 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.60 % 
-JavaScript               44 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.17 % 
+JavaScript               45 mins             ████████████░░░░░░░░░░░░░   49.08 % 
+TypeScript               27 mins             ████████░░░░░░░░░░░░░░░░░   30.20 % 
+CSS                      14 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.82 % 
+Markdown                 3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.48 % 
+Astro                    0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.01 % 
 
 🐱‍💻 Projects: 
-roster-orchestration-engi6 hrs 42 mins       ████████████████░░░░░░░░░   64.19 % 
-roster-wizard            2 hrs 1 min         █████░░░░░░░░░░░░░░░░░░░░   19.44 % 
-draft-project-kronos-agen44 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.12 % 
-job-application-tracker  24 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.87 % 
-sheet-views              18 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.96 % 
+obsidian-job-application-51 mins             ██████████████░░░░░░░░░░░   55.92 % 
+arzenikos-sheet-views    29 mins             ████████░░░░░░░░░░░░░░░░░   31.63 % 
+job-application-tracking-11 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.45 % 
 ```
 
 **I Mostly Code in JavaScript** 
@@ -195,7 +193,7 @@ Astro                    1 repo              ██░░░░░░░░░�
 
 
 
- Last Updated on 20/11/2026 22:55:26 UTC
+ Last Updated on 28/11/2026 00:20:25 UTC
 <!--END_SECTION:waka-->
 
   <br/>
