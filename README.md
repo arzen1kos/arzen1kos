@@ -162,16 +162,17 @@
 🕑︎ Time Zone: Pacific/Auckland
 
 💬 Programming Languages: 
-JavaScript               45 mins             ████████████░░░░░░░░░░░░░   49.08 % 
-TypeScript               27 mins             ████████░░░░░░░░░░░░░░░░░   30.20 % 
-CSS                      14 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.82 % 
-Markdown                 3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.48 % 
-Astro                    0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.01 % 
+JavaScript               4 hrs 44 mins       ███████████░░░░░░░░░░░░░░   44.89 % 
+Markdown                 1 hr 35 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.13 % 
+TypeScript               1 hr 28 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.94 % 
+JSON                     1 hr 25 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.46 % 
+CSS                      46 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.39 % 
 
 🐱‍💻 Projects: 
-obsidian-job-application-51 mins             ██████████████░░░░░░░░░░░   55.92 % 
-arzenikos-sheet-views    29 mins             ████████░░░░░░░░░░░░░░░░░   31.63 % 
-job-application-tracking-11 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.45 % 
+obsidian-job-application-8 hrs 13 mins       ███████████████████░░░░░░   77.72 % 
+job-application-tracking-1 hr 45 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.69 % 
+arzenikos-sheet-views    35 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.58 % 
+job-application-tracker  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.02 % 
 ```
 
 **I Mostly Code in JavaScript** 
@@ -187,7 +188,7 @@ Astro                    1 repo              ██░░░░░░░░░�
 
 
 
- Last Updated on 28/11/2026 00:20:25 UTC
+ Last Updated on 04/12/2026 23:37:59 UTC
 <!--END_SECTION:waka-->
 
   <br/>
